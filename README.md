@@ -92,6 +92,8 @@ uv run python figures.py && uv run python video.py   # fonts are macOS paths
 
 ## Credits
 
-Clips: [DROID](https://droid-dataset.github.io/) via [lerobot/droid_100](https://huggingface.co/datasets/lerobot/droid_100).
+Clips: [DROID](https://droid-dataset.github.io/) (Khazatsky et al., 2024), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+per [the paper](https://arxiv.org/abs/2403.12945), via [lerobot/droid_100](https://huggingface.co/datasets/lerobot/droid_100).
+Changes: cropped, sped up, reversed and overlaid with charts.
 Models: [ResNet-50](https://huggingface.co/microsoft/resnet-50), [DINOv2](https://huggingface.co/facebook/dinov2-large),
 [V-JEPA 2](https://huggingface.co/facebook/vjepa2-vitl-fpc64-256).
