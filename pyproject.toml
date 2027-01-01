@@ -1,0 +1,19 @@
+[project]
+name = "robot-rewind"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "av>=19.2.0",
+    "huggingface-hub>=2.9.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.6.0",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "psutil>=7.2.2",
+    "pyarrow>=27.0.0",
+    "pytest>=9.2.0",
+    "scikit-learn>=1.10.0",
+    "torch>=2.16.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.27.1",
+]
